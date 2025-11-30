@@ -1,50 +1,31 @@
-# Getting Started with Create React App
+#  react_tic_tac_toe
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+== Basicamente um projeto simples da faculdade com o proprosito de exercitar os conhecimentos em react, segundo a requisicao o professor queria um app web que nos pudessemos jogar o jogo da velha com um app proprio nosso, realizei o uso do node para criar a pasta do aplicativos e o uso do react para a criacao do jogo, o software consiste em um jogo da velha padrao onde temos um jogador que e o circulo e outro que e o x, nao implementei ainda  a funcao de empate mais esta no todo.md, voce consegue repetir as jogadas que voce fez e a forma de passar a vez do jogo e feita de forma automatica ==
 
-## Available Scripts
 
-In the project directory, you can run:
 
-### `npm start`
+### Instalacao
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+== Tenha o node instalado no seu ambiente, caso nao tenha tera que baixar
+e clone o repositorio == 
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+### Execucao
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+== navegue com o cmd ate a pasta do projeto e utilize o comando npm start ==
 
-### `npm run build`
+### Requisitos para rodar
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+== Apenas tenha o repositorio clonado na sua maquina e tenha o node instalado tambem ==
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Exemplo de uso 
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+== Desenvolvi esse app com o intuito de responder a atv do professor acredito que nao tenha nenhuma forma de ajudar alguem 
+ou gerar algum tipo de renda com um jogo tao simples e tao antigo, mas acredito que posso fornecer uma base para quem esta 
+estudando react ou pretende aprender. ==
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
+## Autor 
+==+++ Joao Victor Lopes De Araujo +++==
 ### Code Splitting
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
